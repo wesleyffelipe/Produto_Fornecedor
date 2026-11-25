@@ -1,0 +1,12 @@
+import { Router } from "express";
+import produtoController from "../controller/produtoController";
+
+const router = Router();
+
+router.get("/", produtoController.listar);
+router.get("/:id", ProdutoController.buscarPorId);
+router.post("/", ProdutoController.criar);
+router.put("/:id", ProdutoController.atualizar);
+router.delete("/:id", ProdutoController.excluir);
+
+export default router;
